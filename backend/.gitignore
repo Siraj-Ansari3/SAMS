@@ -1,0 +1,43 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+
+# VS Code settings
+.vscode/
+
+# Environment files
+.env
+*.env
+
+# Logs
+*.log
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+
+# Python cache
+*.pyo
+*.pyd
+*.pdb
+
+# Build folders
+build/
+dist/
+*.egg-info/
+
+# Database or data files (optional)
+*.sqlite3
+*.db
+
+# Node modules (if using Node.js for backend)
+node_modules/
+
+# IDE files
+.idea/
+*.iml
